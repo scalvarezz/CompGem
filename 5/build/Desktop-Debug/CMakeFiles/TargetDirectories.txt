@@ -1,0 +1,10 @@
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/PlaneGeometry/CMakeFiles/PlaneGeometry.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/PlaneGeometry/CMakeFiles/edit_cache.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/PlaneGeometry/CMakeFiles/rebuild_cache.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/Viewer2D/CMakeFiles/Viewer2D.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/Viewer2D/CMakeFiles/edit_cache.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/Viewer2D/CMakeFiles/rebuild_cache.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/Viewer2D/CMakeFiles/Viewer2D_autogen_timestamp_deps.dir
+/home/vboxuser/Downloads/CompGeom-main/5/build/Desktop-Debug/Viewer2D/CMakeFiles/Viewer2D_autogen.dir
